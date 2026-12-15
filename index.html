@@ -6,7 +6,7 @@
 <title>Tablero electoral | Consensus Estrategia</title>
 <meta name="description" content="Cómputos oficiales por casilla, encuestas con su margen de error, metas de votos por sección y operación del Día D en una sola consola. Para dirigencias, candidaturas y equipos de estructura en todo México.">
 <meta name="theme-color" content="#1B261F">
-<meta name="generator" content="Consensus Estrategia · landing 2026-12-15.L3">
+<meta name="generator" content="Consensus Estrategia · landing 2026-12-15.R1">
 <link rel="canonical" href="https://consensusestrategia.github.io/Ruta2027/">
 <meta property="og:url" content="https://consensusestrategia.github.io/Ruta2027/">
 <meta property="og:image" content="https://consensusestrategia.github.io/Ruta2027/assets/og-image.jpg">
@@ -221,6 +221,21 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 .CEL-tabla td{color:var(--CEL-suave)}
 .CEL-tabla td.CEL-der{color:var(--CEL-tinta);font-weight:700}
 .CEL-fuente{color:var(--CEL-tenue);font-size:.875rem;margin-top:16px}
+
+/* Cobertura por nivel */
+.CEL-niv__ej{margin:40px 0 0;color:var(--CEL-suave);font-weight:600}
+.CEL-niv{margin-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--CEL-filete)}
+.CEL-niv > div{padding:24px 24px 4px 0;min-width:0}
+.CEL-niv > div + div{padding-left:24px;border-left:1px solid var(--CEL-filete)}
+.CEL-niv b{display:block;font-size:clamp(2.4rem,4.6vw,3.6rem);font-weight:800;letter-spacing:-0.035em;line-height:1;color:var(--CEL-meta)}
+.CEL-niv h3{margin-top:12px}
+.CEL-niv p{color:var(--CEL-suave);font-size:1rem;margin:8px 0 0}
+@media (max-width:1020px){
+  .CEL-niv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .CEL-niv > div,.CEL-niv > div + div{padding:22px 16px 8px 0;border-left:0}
+  .CEL-niv > div:nth-child(even){padding-left:16px;border-left:1px solid var(--CEL-filete)}
+  .CEL-niv > div:nth-child(n+3){border-top:1px solid var(--CEL-filete)}
+}
 
 /* Calendario */
 .CEL-cal{margin-top:56px}
@@ -575,25 +590,16 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 
 <section class="CEL-banda CEL-banda--fondo" aria-labelledby="CEL-h-cob">
   <div class="CEL-cont">
-    <h2 id="CEL-h-cob">Lo que ya está construido.</h2>
-    <div class="CEL-cob">
-      <p class="CEL-cob__gran"><b class="CEL-num">3,783</b><span>secciones con cómputo de Jalisco en el mapa 2D y 3D</span></p>
-      <div>
-        <div class="CEL-tabla-cont">
-          <table class="CEL-tabla">
-            <caption>Distritos con panorama, mapa seccional, comparación local contra federal, escenarios 2027, metas de votación, plan operativo e informe.</caption>
-            <thead><tr><th scope="col">Distrito</th><th scope="col">Territorio</th><th scope="col" class="CEL-der">Secciones</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Distrito 10</th><td>Zapopan</td><td class="CEL-der">163</td></tr>
-              <tr><th scope="row">Distrito 4</th><td>Zapopan</td><td class="CEL-der">149</td></tr>
-              <tr><th scope="row">Distrito 3 federal</th><td>13 municipios</td><td class="CEL-der">214</td></tr>
-              <tr><th scope="row">Distrito 19 local</th><td>20 municipios</td><td class="CEL-der">278</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="CEL-fuente">Fuentes: cómputos por casilla del IEPC Jalisco y del INE, cartografía seccional del INE y lista nominal por edad y sexo del INE.</p>
-      </div>
+    <h2 id="CEL-h-cob">Cobertura: por casillas, secciones, distritos y municipios.</h2>
+    <p class="CEL-intro">El tablero ya opera en varias entidades y se arma igual para cualquier estado del país. Cada nivel tiene su mapa, su ficha y su lectura.</p>
+    <p class="CEL-niv__ej">Por ejemplo, en Jalisco:</p>
+    <div class="CEL-niv">
+      <div><b class="CEL-num">10,883</b><h3>Casillas</h3><p>El resultado de cada casilla y su reporte el Día D.</p></div>
+      <div><b class="CEL-num">3,783</b><h3>Secciones</h3><p>Ficha, meta y votos que faltan en cada sección con cómputo.</p></div>
+      <div><b class="CEL-num">20</b><h3>Distritos locales</h3><p>Escenarios, metas de votación y plan operativo por distrito.</p></div>
+      <div><b class="CEL-num">125</b><h3>Municipios</h3><p>Panorama municipal y comparación de la votación local contra la federal.</p></div>
     </div>
+    <p class="CEL-fuente">Fuentes del ejemplo de Jalisco: cómputos por casilla de la diputación local 2024 del IEPC Jalisco y del INE, cartografía seccional del INE.</p>
   </div>
 </section>
 
@@ -711,7 +717,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
         <p><a href="https://consensusestrategia.github.io/Home/">Sitio de Consensus Estrategia</a></p>
       </div>
     </div>
-    <p class="CEL-pie__leg">© <span id="CEL-anio">2026</span> Consensus Estrategia. Resultados electorales tomados de fuentes oficiales de los institutos electorales locales y del INE. Mapa municipal de México trazado a partir de «Municipalities of Mexico 2021» (Wikimedia Commons).</p>
+    <p class="CEL-pie__leg">© <span id="CEL-anio">2026</span> Consensus Estrategia. Resultados electorales tomados de fuentes oficiales de los institutos electorales locales y del INE. Límites municipales: INEGI, Marco Geoestadístico 2025.</p>
   </div>
 </footer>
 
@@ -762,7 +768,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 (function () {
   'use strict';
   var M = {"jal": [-105.69715, 18.92004, -101.51292, 22.75048], "d10": [-103.47223, 20.61338, -103.39189, 20.73848], "s2903": [-103.4009, 20.73134, -103.39699, 20.73536], "s3193": [-103.42149, 20.61694, -103.41831, 20.62049], "mun": {"Ameca": [-104.0625, 20.5348], "Autlán de Navarro": [-104.305, 19.7566], "Zapotlán el Grande": [-103.5123, 19.6973], "Colotlán": [-103.2779, 22.0984], "Guadalajara": [-103.3352, 20.6782], "Lagos de Moreno": [-101.8696, 21.5333], "Ocotlán": [-102.7383, 20.3858], "Puerto Vallarta": [-105.1489, 20.6981], "Tepatitlán de Morelos": [-102.7133, 20.8173], "Tlajomulco de Zúñiga": [-103.3973, 20.4787], "San Pedro Tlaquepaque": [-103.3486, 20.5924], "Tonalá": [-103.2118, 20.6184], "Zapopan": [-103.4858, 20.7914]}};
-  var MXB = [-118.426, 14.506, -86.685, 32.736];
+  var MXB = [-117.124, 14.544, -86.722, 32.711];
   var REC = document.getElementById('inicio');
   var CONT = document.getElementById('CEL-mapa');
   if (!REC || !CONT) return;
@@ -861,7 +867,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     pinta(0, 'secc-borde', 'line-opacity', 0.55 * (1 - k3));
     var lejos = 1 - clamp((t - 0.25) / 0.6, 0, 1);
     pinta(0, 'mun', 'line-opacity', (0.55 * (1 - k3) + 0.12) * (1 - lejos));
-    pinta(0, 'mx', 'fill-opacity', 0.22 + 0.78 * lejos);
+    pinta(0, 'mx', 'fill-opacity', 0.3 + 0.7 * lejos);
     pinta(0, 'mx-borde', 'line-opacity', 0.5 * lejos);
   }
   var pedido = false;
@@ -885,7 +891,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     map.addSource('mun', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a !== b && a.properties.m !== b.properties.m; }) });
     map.addSource('d10', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a === b ? !!a.properties.d10 : !!a.properties.d10 !== !!b.properties.d10; }) });
     map.addSource('mx', { type: 'geojson', data: window.CEL_MUN || { type: 'FeatureCollection', features: [] } });
-    map.addLayer({ id: 'mx', type: 'fill', source: 'mx', paint: { 'fill-color': ['match', ['get', 'c'], 1, '#CF5D76', 2, '#FF9A3C', '#5B8FDB'], 'fill-opacity': 1, 'fill-antialias': true } });
+    map.addLayer({ id: 'mx', type: 'fill', source: 'mx', paint: { 'fill-color': ['match', ['get', 'c'], 1, '#4B504D', 2, '#5B615D', 3, '#6B716D', 4, '#7C827E', '#8E948F'], 'fill-opacity': 1, 'fill-antialias': true } });
     map.addLayer({ id: 'mx-borde', type: 'line', source: 'mx', paint: { 'line-color': '#1B261F', 'line-width': 0.35, 'line-opacity': 0.5 } });
     map.addLayer({ id: 'secc-plano', type: 'fill', source: 'secc', paint: { 'fill-color': COL, 'fill-opacity': 1, 'fill-antialias': true } });
     map.addLayer({ id: 'secc-borde', type: 'line', source: 'secc', paint: { 'line-color': '#1B261F', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.2, 12, 0.8], 'line-opacity': 0.55 } });
@@ -911,9 +917,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     var d = envuelve('CEL-et CEL-et--d'); d.firstChild.textContent = 'Distrito 10 de Zapopan';
     new maplibregl.Marker({ element: d, anchor: 'bottom' }).setLngLat([(M.d10[0] + M.d10[2]) / 2, M.d10[3] + 0.004]).addTo(map);
     marcas.push({ el: d, pasos: [3] });
-    var jl = envuelve('CEL-et CEL-et--d'); jl.firstChild.textContent = 'Jalisco';
-    new maplibregl.Marker({ element: jl, anchor: 'bottom' }).setLngLat([-103.6, 22.6]).addTo(map);
-    marcas.push({ el: jl, pasos: [0] });
+
     function globo(s, b, filas, nota) {
       var el = envuelve('CEL-globo');
       el.firstChild.innerHTML = '<b>Sección ' + s + '</b>' + filas.map(function (f) { return '<span><i style="background:' + f[2] + '"></i>' + f[0] + ' ' + f[1] + '</span>'; }).join('') + '<em>' + nota + '</em>';
