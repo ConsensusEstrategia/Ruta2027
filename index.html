@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tablero electoral | Consensus Estrategia</title>
-<meta name="description" content="Cómputos oficiales por casilla, encuestas con su margen de error, metas de votos por sección y operación del Día D en una sola consola. Para dirigencias, candidaturas y equipos de estructura en Jalisco.">
+<meta name="description" content="Cómputos oficiales por casilla, encuestas con su margen de error, metas de votos por sección y operación del Día D en una sola consola. Para dirigencias, candidaturas y equipos de estructura en todo México.">
 <meta name="theme-color" content="#1B261F">
-<meta name="generator" content="Consensus Estrategia · landing 2026-12-15.L2">
+<meta name="generator" content="Consensus Estrategia · landing 2026-12-15.L3">
 <link rel="canonical" href="https://consensusestrategia.github.io/Landing_2027/">
 <meta property="og:url" content="https://consensusestrategia.github.io/Landing_2027/">
 <meta property="og:image" content="https://consensusestrategia.github.io/Landing_2027/assets/og-image.jpg">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="Consensus Estrategia">
 <meta property="og:title" content="La elección se gana sección por sección">
-<meta property="og:description" content="Tablero electoral de Consensus Estrategia: las 3,783 secciones con cómputo de Jalisco, con resultados oficiales, metas de votos y operación del Día D.">
+<meta property="og:description" content="Tablero electoral de Consensus Estrategia para todo México: resultados oficiales por sección, metas de votos y operación del Día D.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -87,7 +87,9 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 .CEL-pm{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--CEL-cab) + 32px) 0 56px}
 .CEL-pm__in{max-width:var(--CEL-ancho);margin:0 auto;padding:0 24px;width:100%}
 .CEL-pm--hero .CEL-pm__in{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr) minmax(0,360px);align-items:center}
-.CEL-pm--hero .CEL-tar{grid-column:3}
+.CEL-pm--hero .CEL-pm__in{align-items:stretch}
+.CEL-pm--hero .CEL-pm__in > div{align-self:center}
+.CEL-pm--hero .CEL-tar{grid-column:3;align-self:end;margin-bottom:-8px}
 .CEL-pm h1{font-size:clamp(2.35rem,4.8vw,4.25rem);max-width:15ch}
 .CEL-pm__lead{font-size:clamp(1.0625rem,1.4vw,1.25rem);color:var(--CEL-suave);max-width:50ch;margin:24px 0 12px}
 .CEL-pm__para{color:var(--CEL-tenue);font-size:.9375rem;max-width:50ch;margin-bottom:28px}
@@ -157,6 +159,14 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   .CEL-globo{font-size:.75rem;min-width:140px;padding:7px 10px 8px}
   .CEL-et{font-size:.75rem}
 }
+.CEL-rec[data-modo="0"] .CEL-ley{display:none}
+@media (max-width:900px){
+  .CEL-rec[data-modo="0"] .CEL-rec__velo{background:linear-gradient(180deg,rgba(27,38,31,.95) 0,rgba(27,38,31,.7) 34%,rgba(27,38,31,0) 52%)}
+  .CEL-rec[data-modo="5"] .CEL-et{opacity:0!important}
+  .CEL-rec[data-modo="5"] .CEL-rec__velo{background:rgba(27,38,31,.88)}
+  .CEL-pm--hero .CEL-tar{align-self:auto;margin-bottom:0}
+}
+@media (min-width:901px){ .CEL-rec[data-modo="0"] .CEL-rec__velo{background:linear-gradient(90deg,rgba(27,38,31,.95) 0,rgba(27,38,31,.9) 34%,rgba(27,38,31,.45) 44%,rgba(27,38,31,0) 52%)} }
 
 /* Cinco fuentes */
 .CEL-fuentes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -337,7 +347,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   <div class="CEL-rec__mapa" aria-hidden="true">
     <div id="CEL-mapa"></div>
     <div class="CEL-rec__velo"></div>
-    <div class="CEL-rec__prog"><span id="CEL-prog-n">1 de 5</span><i class="CEL-on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="CEL-rec__prog"><span id="CEL-prog-n">1 de 6</span><i class="CEL-on"></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="CEL-ley">
       <p>Ganador por sección, diputación local 2024</p>
       <ul>
@@ -354,13 +364,28 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
         <div>
           <h1 id="CEL-h1">La elección se gana sección por sección. Este tablero le dice en cuáles.</h1>
           <p class="CEL-pm__lead">Consensus Estrategia reúne en una sola consola los cómputos oficiales por casilla, las encuestas con su margen de error, la meta de votos de cada sección y la operación del Día D. Su equipo decide con el mismo dato, cada mañana.</p>
-          <p class="CEL-pm__para">Para dirigencias de partido, candidaturas, coordinación de estructura y consultoras de campaña.</p>
+          <p class="CEL-pm__para">Para dirigencias de partido, candidaturas, coordinación de estructura y consultoras de campaña en todo México.</p>
           <div class="CEL-acciones">
             <a class="CEL-boton CEL-boton--meta" id="CEL-cta-hero" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
             <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
           </div>
           <p class="CEL-cuenta"><b class="CEL-num CEL-dias">173</b><span>días para la jornada electoral del 6 de junio de 2027.</span></p>
         </div>
+        <article class="CEL-tar" aria-label="Alcance nacional del tablero">
+          <p class="CEL-tar__q">¿Para qué estados sirve?</p>
+          <p class="CEL-tar__a">Para <b>todo México</b>: las 32 entidades, cada una con sus distritos, sus secciones y sus casillas. Los resultados cargados hoy en esta página son los de Jalisco.</p>
+          <dl class="CEL-tar__cifras">
+            <div><dt>32</dt><dd>entidades</dd></div>
+            <div><dt>300</dt><dd>distritos federales</dd></div>
+            <div><dt>3,783</dt><dd>secciones de Jalisco ya cargadas</dd></div>
+          </dl>
+          <p class="CEL-tar__pie">Baja para ver Jalisco, sección por sección.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="CEL-pm" data-paso="1">
+      <div class="CEL-pm__in">
         <article class="CEL-tar" aria-label="Jalisco en la elección de 2024">
           <p class="CEL-tar__q">¿Cuánto se votó en Jalisco en 2024?</p>
           <p class="CEL-tar__a"><b>3,789,518 votos</b> en las 3,783 secciones con cómputo. Votó el 57.2&nbsp;% de la lista nominal.</p>
@@ -374,7 +399,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       </div>
     </div>
 
-    <div class="CEL-pm" data-paso="1">
+    <div class="CEL-pm" data-paso="2">
       <div class="CEL-pm__in">
         <article class="CEL-tar">
           <p class="CEL-tar__q">¿Dónde está el volumen de la elección?</p>
@@ -389,7 +414,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       </div>
     </div>
 
-    <div class="CEL-pm" data-paso="2">
+    <div class="CEL-pm" data-paso="3">
       <div class="CEL-pm__in">
         <article class="CEL-tar">
           <p class="CEL-tar__q">¿Cómo se ve un distrito por dentro?</p>
@@ -404,7 +429,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       </div>
     </div>
 
-    <div class="CEL-pm" data-paso="3">
+    <div class="CEL-pm" data-paso="4">
       <div class="CEL-pm__in">
         <article class="CEL-tar">
           <p class="CEL-tar__q">¿Dónde se decide una elección?</p>
@@ -419,11 +444,11 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       </div>
     </div>
 
-    <div class="CEL-pm" data-paso="4">
+    <div class="CEL-pm" data-paso="5">
       <div class="CEL-pm__in">
         <div style="max-width:560px">
           <h2>Su territorio, sección por sección, en una sola consola.</h2>
-          <p class="CEL-pm__lead">Lo que acaba de ver es el mapa del tablero con los cómputos oficiales. En la presentación lo recorremos con su municipio o su distrito.</p>
+          <p class="CEL-pm__lead">Lo que acaba de ver es el mapa del tablero con los cómputos oficiales. Para la presentación cargamos su estado con sus secciones y sus resultados oficiales, y lo recorremos con su municipio o su distrito.</p>
           <div class="CEL-acciones">
             <a class="CEL-boton CEL-boton--meta" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
             <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
@@ -444,7 +469,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       <p class="CEL-intro">El tablero junta las cinco fuentes y las cruza: la meta de cada sección se calcula con el resultado oficial y se sigue con la encuesta, la estructura y lo que reportan las casillas.</p>
     </div>
     <ul class="CEL-lista">
-      <li><strong>Resultados oficiales</strong><span>Cómputos por casilla y por sección del IEPC Jalisco y del INE.</span></li>
+      <li><strong>Resultados oficiales</strong><span>Cómputos por casilla y por sección de los institutos electorales locales y del INE.</span></li>
       <li><strong>Encuestas</strong><span>Cada levantamiento con su margen de error y su evolución mes a mes.</span></li>
       <li><strong>Redes y atención</strong><span>Escucha digital, favorabilidad y mensajes de todos los canales en una sola bandeja.</span></li>
       <li><strong>Estructura</strong><span>Plan operativo, ruta crítica y orden de trabajo por sección.</span></li>
@@ -461,7 +486,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       <li class="CEL-paso">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" fill="none" stroke="#6F8A74" stroke-width="2"/><rect x="10" y="10" width="44" height="44" fill="#FFE45C"/></svg>
         <div><p class="CEL-paso__esc"><b>1</b>Estado</p><h3>El mapa completo, en 2D y 3D</h3></div>
-        <div><p>Las 3,783 secciones con cómputo de Jalisco, con sus límites municipales. Cada capa responde una pregunta: avance contra la meta, ganador de la sección, prioridad, voto dividido y participación. Debajo, la lista nominal por edad y sexo y la participación de jóvenes.</p></div>
+        <div><p>Cada estado con sus secciones y sus límites municipales; en Jalisco, sus 3,783 secciones con cómputo. Cada capa responde una pregunta: avance contra la meta, ganador de la sección, prioridad, voto dividido y participación. Debajo, la lista nominal por edad y sexo y la participación de jóvenes.</p></div>
       </li>
       <li class="CEL-paso">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" fill="none" stroke="#6F8A74" stroke-width="2"/><rect x="17" y="17" width="30" height="30" fill="#FFE45C"/></svg>
@@ -588,12 +613,12 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       <div class="CEL-eje__mes"><span>dic</span><span>ene</span><span>feb</span><span>mar</span><span>abr</span><span>may</span><span>jun</span></div>
     </div>
     <ul class="CEL-hitos">
-      <li><time datetime="2027-04-04">4 de abril</time><span>Inician las campañas</span></li>
-      <li><time datetime="2027-06-02">2 de junio</time><span>Cierran las campañas</span></li>
+      <li><time datetime="2027-04-04">4 de abril</time><span>Inician las campañas federales</span></li>
+      <li><time datetime="2027-06-02">2 de junio</time><span>Cierran las campañas federales</span></li>
       <li><time datetime="2027-06-03">3 al 5 de junio</time><span>Periodo de reflexión (veda)</span></li>
       <li class="CEL-hitos--jor"><time datetime="2027-06-06">6 de junio de 2027</time><span>Jornada electoral</span></li>
     </ul>
-    <p class="CEL-fuente">Fechas: calendario del Proceso Electoral Federal 2026-2027 (INE) y proceso electoral local concurrente 2026-2027 en Jalisco (IEPC).</p>
+    <p class="CEL-fuente">Fechas: calendario del Proceso Electoral Federal 2026-2027 (INE). Las campañas locales de cada estado siguen el calendario de su instituto electoral.</p>
   </div>
 </section>
 
@@ -622,7 +647,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       <div>
         <h3>Cómo se cobra</h3>
         <p>Licencia de uso por territorio más una mensualidad de servicio, con vigencia hasta el 30 de junio de 2027. La cotización se arma con su territorio y su equipo, y se la enviamos por WhatsApp.</p>
-        <p>Factura Consensus Estrategia S. de R.L. de C.V. El contrato y la factura describen el servicio con precisión, porque para su campaña es un gasto que se reporta a fiscalización.</p>
+        <p>Factura Consensus Estrategia. El contrato y la factura describen el servicio con precisión, porque para su campaña es un gasto que se reporta a fiscalización.</p>
       </div>
     </div>
     <div class="CEL-contr__cta">
@@ -637,11 +662,11 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     <div class="CEL-faq">
       <details>
         <summary>¿De dónde salen los datos?</summary>
-        <p>De los cómputos oficiales por casilla del IEPC Jalisco y del INE, de la cartografía seccional del INE y de la información que su equipo captura. Cuando un dato no existe, el tablero lo dice: no se estima ni se rellena.</p>
+        <p>De los cómputos oficiales por casilla de los institutos electorales locales y del INE, de la cartografía seccional del INE y de la información que su equipo captura. Cuando un dato no existe, el tablero lo dice: no se estima ni se rellena.</p>
       </details>
       <details>
         <summary>¿Puedo ver mi municipio o distrito en la presentación?</summary>
-        <p>Sí. Si su territorio está en Jalisco, ya está en el mapa: lo revisamos con sus secciones y sus resultados oficiales.</p>
+        <p>Sí. Para la presentación cargamos su estado con sus secciones y sus resultados oficiales, y lo revisamos con usted.</p>
       </details>
       <details>
         <summary>¿Funciona en el celular?</summary>
@@ -661,8 +686,8 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 
 <section class="CEL-cierre" id="contacto" aria-labelledby="CEL-h-cierre">
   <div class="CEL-cont">
-    <h2 id="CEL-h-cierre">Si compite en Jalisco, su territorio ya está en el mapa.</h2>
-    <p>Agende una presentación y revisamos juntos sus secciones, su meta y su plan de trabajo.</p>
+    <h2 id="CEL-h-cierre">Compita donde compita en México, su territorio cabe en este tablero.</h2>
+    <p>Agende una presentación: cargamos su estado con sus secciones y sus resultados oficiales, y revisamos juntos su meta y su plan de trabajo.</p>
     <div class="CEL-acciones">
       <a class="CEL-boton CEL-boton--meta" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
       <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
@@ -677,7 +702,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     <div class="CEL-pie__rej">
       <img src="data:image/webp;base64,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" alt="" width="72" height="72">
       <div>
-        <strong>Consensus Estrategia S. de R.L. de C.V.</strong>
+        <strong>Consensus Estrategia</strong>
         <p>Estrategia política, gubernamental y económica.</p>
         <p>San Pedro Tlaquepaque, Jalisco.</p>
       </div>
@@ -686,7 +711,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
         <p><a href="https://consensusestrategia.github.io/Home/">Sitio de Consensus Estrategia</a></p>
       </div>
     </div>
-    <p class="CEL-pie__leg">© <span id="CEL-anio">2026</span> Consensus Estrategia. Resultados electorales tomados de fuentes oficiales del IEPC Jalisco y del INE.</p>
+    <p class="CEL-pie__leg">© <span id="CEL-anio">2026</span> Consensus Estrategia. Resultados electorales tomados de fuentes oficiales de los institutos electorales locales y del INE. Mapa municipal de México trazado a partir de «Municipalities of Mexico 2021» (Wikimedia Commons).</p>
   </div>
 </footer>
 
@@ -729,6 +754,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 <script src="assets/maplibre-gl.js"></script>
 <script src="assets/topojson-client.js"></script>
 <script src="assets/jalisco-secciones.js"></script>
+<script src="assets/mexico-municipios.js"></script>
 <script>
 /* Recorrido del mapa: la cámara se mueve con el scroll entre cinco encuadres.
    Mapa del tablero (MapLibre 4.7.1) sin teselas: secciones del INE coloreadas por ganador
@@ -736,6 +762,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 (function () {
   'use strict';
   var M = {"jal": [-105.69715, 18.92004, -101.51292, 22.75048], "d10": [-103.47223, 20.61338, -103.39189, 20.73848], "s2903": [-103.4009, 20.73134, -103.39699, 20.73536], "s3193": [-103.42149, 20.61694, -103.41831, 20.62049], "mun": {"Ameca": [-104.0625, 20.5348], "Autlán de Navarro": [-104.305, 19.7566], "Zapotlán el Grande": [-103.5123, 19.6973], "Colotlán": [-103.2779, 22.0984], "Guadalajara": [-103.3352, 20.6782], "Lagos de Moreno": [-101.8696, 21.5333], "Ocotlán": [-102.7383, 20.3858], "Puerto Vallarta": [-105.1489, 20.6981], "Tepatitlán de Morelos": [-102.7133, 20.8173], "Tlajomulco de Zúñiga": [-103.3973, 20.4787], "San Pedro Tlaquepaque": [-103.3486, 20.5924], "Tonalá": [-103.2118, 20.6184], "Zapopan": [-103.4858, 20.7914]}};
+  var MXB = [-118.426, 14.506, -86.685, 32.736];
   var REC = document.getElementById('inicio');
   var CONT = document.getElementById('CEL-mapa');
   if (!REC || !CONT) return;
@@ -767,21 +794,21 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       var col = colorDe(m);
       map.setPaintProperty('secc-plano', 'fill-color', col);
       map.setPaintProperty('secc-3d', 'fill-extrusion-color', col);
-      map.setPaintProperty('d10', 'line-opacity', m === 2 || m === 3 ? 1 : 0);
+      map.setPaintProperty('d10', 'line-opacity', m === 3 || m === 4 ? 1 : 0);
       map.setPaintProperty('secc-3d', 'fill-extrusion-height', altura(m));
     }
   }
 
   /* altura = votos totales; la escala baja con el acercamiento para que las columnas se lean igual en el estado y en el distrito */
   function altura(m) {
-    var solo = m === 2 || m === 3, v = function (k) { var x = ['*', ['get', 'h'], k]; return solo ? ['case', ['has', 'd10'], x, 0] : x; };
+    var solo = m === 3 || m === 4, v = function (k) { var x = ['*', ['get', 'h'], k]; return solo ? ['case', ['has', 'd10'], x, 0] : x; };
     return ['interpolate', ['linear'], ['zoom'], 5, v(30), 7.5, v(5), 11, v(0.4), 13, v(0.2), 15, v(0.1)];
   }
   var COL = ['match', ['get', 'g'], 1, '#CF5D76', 2, '#FF9A3C', 3, '#5B8FDB', '#3E5A48'];
   var APAG = ['match', ['get', 'g'], 1, '#3B2F32', 2, '#443B24', 3, '#27393F', '#26332B'];
   function colorDe(m) {
-    if (m === 2) return ['case', ['has', 'd10'], COL, APAG];
-    if (m === 3) return ['case', ['has', 'k'], '#FFE45C', ['has', 'd10'], COL, APAG];
+    if (m === 3) return ['case', ['has', 'd10'], COL, APAG];
+    if (m === 4) return ['case', ['has', 'k'], '#FFE45C', ['has', 'd10'], COL, APAG];
     return COL;
   }
 
@@ -793,7 +820,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   /* encuadres de cada paso, según el tamaño de la pantalla */
   function encuadres() {
     var w = CONT.clientWidth, h = CONT.clientHeight, movil = w < 900;
-    var pHero = movil ? { top: Math.round(h * 0.52), bottom: 20, left: 12, right: 12 } : { top: 96, bottom: 48, left: Math.round(w * 0.45), right: Math.round(w * 0.26) };
+    var pHero = movil ? { top: Math.round(h * 0.5), bottom: 16, left: 8, right: 8 } : { top: 84, bottom: Math.round(h * 0.30), left: Math.round(w * 0.46), right: Math.round(w * 0.02) };
     var pNorm = movil ? { top: 120, bottom: Math.round(h * 0.5), left: 16, right: 16 } : { top: 110, bottom: 80, left: Math.round(w * 0.42), right: Math.round(w * 0.08) };
     var pFin = movil ? pNorm : { top: 110, bottom: 80, left: Math.round(w * 0.47), right: Math.round(w * 0.06) };
     function cam(b, p, pitch, bearing, dz, hacia, k) {
@@ -804,8 +831,10 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     }
     var dos = [Math.min(M.s2903[0], M.s3193[0]) - 0.012, Math.min(M.s2903[1], M.s3193[1]) - 0.012, Math.max(M.s2903[2], M.s3193[2]) + 0.012, Math.max(M.s2903[3], M.s3193[3]) + 0.012];
     var gdl = M.mun['Guadalajara'];
+    var cMx = map.cameraForBounds([[MXB[0], MXB[1]], [MXB[2], MXB[3]]], { padding: pHero });
     K = [
-      cam(M.jal, pHero, 0, 0, 0),
+      { c: [cMx.center.lng, cMx.center.lat], z: cMx.zoom + (movil ? 0.1 : 0.05), p: 0, b: 0 },
+      cam(M.jal, pNorm, 0, 0, 0),
       cam(M.jal, pNorm, 55, -20, movil ? 0.3 : 0.35, gdl, 0.35),
       cam(M.d10, pNorm, 52, -14, -0.15),
       cam(dos, pNorm, 50, 16, -0.1),
@@ -830,7 +859,10 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     pinta(0, 'secc-3d', 'fill-extrusion-opacity', 0.95 * k3);
     pinta(0, 'secc-plano', 'fill-opacity', 1 - k3);
     pinta(0, 'secc-borde', 'line-opacity', 0.55 * (1 - k3));
-    pinta(0, 'mun', 'line-opacity', 0.55 * (1 - k3) + 0.12);
+    var lejos = 1 - clamp((t - 0.25) / 0.6, 0, 1);
+    pinta(0, 'mun', 'line-opacity', (0.55 * (1 - k3) + 0.12) * (1 - lejos));
+    pinta(0, 'mx', 'fill-opacity', 0.22 + 0.78 * lejos);
+    pinta(0, 'mx-borde', 'line-opacity', 0.5 * lejos);
   }
   var pedido = false;
   function pide() { if (!pedido) { pedido = true; requestAnimationFrame(actualiza); } }
@@ -852,6 +884,9 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     map.addSource('estado', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a === b; }) });
     map.addSource('mun', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a !== b && a.properties.m !== b.properties.m; }) });
     map.addSource('d10', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a === b ? !!a.properties.d10 : !!a.properties.d10 !== !!b.properties.d10; }) });
+    map.addSource('mx', { type: 'geojson', data: window.CEL_MUN || { type: 'FeatureCollection', features: [] } });
+    map.addLayer({ id: 'mx', type: 'fill', source: 'mx', paint: { 'fill-color': ['match', ['get', 'c'], 1, '#CF5D76', 2, '#FF9A3C', '#5B8FDB'], 'fill-opacity': 1, 'fill-antialias': true } });
+    map.addLayer({ id: 'mx-borde', type: 'line', source: 'mx', paint: { 'line-color': '#1B261F', 'line-width': 0.35, 'line-opacity': 0.5 } });
     map.addLayer({ id: 'secc-plano', type: 'fill', source: 'secc', paint: { 'fill-color': COL, 'fill-opacity': 1, 'fill-antialias': true } });
     map.addLayer({ id: 'secc-borde', type: 'line', source: 'secc', paint: { 'line-color': '#1B261F', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.2, 12, 0.8], 'line-opacity': 0.55 } });
     map.addLayer({ id: 'mun', type: 'line', source: 'mun', paint: { 'line-color': '#F2F4EE', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 11, 1.4], 'line-opacity': 0.67 } });
@@ -865,8 +900,8 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 
     function envuelve(cls) { var o = document.createElement('div'), i = document.createElement('div'); i.className = cls; o.appendChild(i); return o; }
     var ET = [
-      ['Guadalajara', [0, 1, 4]], ['Puerto Vallarta', [1]], ['Lagos de Moreno', [0, 1, 4]], ['Tepatitlán de Morelos', [1, 4]],
-      ['Zapotlán el Grande', [0, 1, 4]], ['Autlán de Navarro', [1, 4]], ['Colotlán', [0, 1, 4]], ['Ocotlán', [1, 4]]
+      ['Guadalajara', [1, 2, 5]], ['Puerto Vallarta', [2]], ['Lagos de Moreno', [1, 2, 5]], ['Tepatitlán de Morelos', [2, 5]],
+      ['Zapotlán el Grande', [1, 2, 5]], ['Autlán de Navarro', [2, 5]], ['Colotlán', [1, 2, 5]], ['Ocotlán', [2, 5]]
     ];
     ET.forEach(function (x) {
       var el = envuelve('CEL-et'); el.firstChild.textContent = x[0];
@@ -875,12 +910,15 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     });
     var d = envuelve('CEL-et CEL-et--d'); d.firstChild.textContent = 'Distrito 10 de Zapopan';
     new maplibregl.Marker({ element: d, anchor: 'bottom' }).setLngLat([(M.d10[0] + M.d10[2]) / 2, M.d10[3] + 0.004]).addTo(map);
-    marcas.push({ el: d, pasos: [2] });
+    marcas.push({ el: d, pasos: [3] });
+    var jl = envuelve('CEL-et CEL-et--d'); jl.firstChild.textContent = 'Jalisco';
+    new maplibregl.Marker({ element: jl, anchor: 'bottom' }).setLngLat([-103.6, 22.6]).addTo(map);
+    marcas.push({ el: jl, pasos: [0] });
     function globo(s, b, filas, nota) {
       var el = envuelve('CEL-globo');
       el.firstChild.innerHTML = '<b>Sección ' + s + '</b>' + filas.map(function (f) { return '<span><i style="background:' + f[2] + '"></i>' + f[0] + ' ' + f[1] + '</span>'; }).join('') + '<em>' + nota + '</em>';
       new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]).addTo(map);
-      marcas.push({ el: el, pasos: [3] });
+      marcas.push({ el: el, pasos: [4] });
     }
     globo(2903, M.s2903, [['MORENA y aliados', 345, '#CF5D76'], ['MC', 341, '#FF9A3C']], 'Ganó por 4 votos');
     globo(3193, M.s3193, [['MC', 264, '#FF9A3C'], ['MORENA y aliados', 260, '#CF5D76']], 'Ganó por 4 votos');
