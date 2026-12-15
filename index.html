@@ -6,8 +6,7 @@
 <title>Tablero electoral | Consensus Estrategia</title>
 <meta name="description" content="Cómputos oficiales por casilla, encuestas con su margen de error, metas de votos por sección y operación del Día D en una sola consola. Para dirigencias, candidaturas y equipos de estructura en Jalisco.">
 <meta name="theme-color" content="#1B261F">
-<meta name="generator" content="Consensus Estrategia · landing 2026-12-14.L1">
-<!-- CAMBIAR: reemplace NOMBRE-DEL-REPO por el nombre de su repositorio en las 4 líneas siguientes -->
+<meta name="generator" content="Consensus Estrategia · landing 2026-12-15.L2">
 <link rel="canonical" href="https://consensusestrategia.github.io/Landing_2027/">
 <meta property="og:url" content="https://consensusestrategia.github.io/Landing_2027/">
 <meta property="og:image" content="https://consensusestrategia.github.io/Landing_2027/assets/og-image.jpg">
@@ -16,7 +15,7 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="Consensus Estrategia">
 <meta property="og:title" content="La elección se gana sección por sección">
-<meta property="og:description" content="Tablero electoral de Consensus Estrategia: las 3,787 secciones de Jalisco con resultados oficiales, metas de votos y operación del Día D.">
+<meta property="og:description" content="Tablero electoral de Consensus Estrategia: las 3,783 secciones con cómputo de Jalisco, con resultados oficiales, metas de votos y operación del Día D.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -55,20 +54,20 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 
 /* Cabecera: tres zonas macizas 34/33/33 de la identidad Consensus */
 .CEL-cab{position:sticky;top:0;z-index:50;height:var(--CEL-cab);border-bottom:3px solid var(--CEL-ok);--CEL-lado:max(24px,calc((100vw - var(--CEL-ancho)) / 2 + 24px))}
-.CEL-cab__in{height:100%;display:grid;grid-template-columns:34fr 33fr 33fr}
+.CEL-cab__in{height:100%;display:grid;grid-template-columns:minmax(max-content,34fr) minmax(0,33fr) minmax(max-content,33fr)}
 .CEL-z{display:flex;align-items:center;min-width:0}
-.CEL-z1{background:#24332A;padding-left:var(--CEL-lado)}
+.CEL-z1{background:#24332A;padding-left:var(--CEL-lado);padding-right:20px}
 .CEL-z2{background:#3E5A48;justify-content:center}
-.CEL-z3{background:#6F8A74;justify-content:flex-end;padding-right:var(--CEL-lado)}
+.CEL-z3{background:#6F8A74;justify-content:flex-end;padding-right:var(--CEL-lado);padding-left:20px}
 .CEL-marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:1rem;letter-spacing:-0.01em;white-space:nowrap}
 .CEL-marca img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px rgba(242,244,238,.18)}
 .CEL-nav{display:flex;gap:2px}
-.CEL-nav a{text-decoration:none;font-size:.9375rem;font-weight:500;padding:8px 10px;border-radius:6px;color:var(--CEL-tinta)}
+.CEL-nav a{white-space:nowrap;text-decoration:none;font-size:.9375rem;font-weight:500;padding:8px 10px;border-radius:6px;color:var(--CEL-tinta)}
 .CEL-nav a:hover{background:rgba(27,38,31,.45)}
 .CEL-cab .CEL-boton{background:#24332A;color:var(--CEL-tinta);border-color:#24332A;padding:10px 16px;font-size:.9375rem}
 .CEL-cab .CEL-boton:hover{background:#1B261F}
 
-.CEL-boton{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;padding:14px 22px;border-radius:8px;border:2px solid transparent;cursor:pointer;transition:background-color .15s ease}
+.CEL-boton{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;font:inherit;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;padding:14px 22px;border-radius:8px;border:2px solid transparent;cursor:pointer;transition:background-color .15s ease}
 .CEL-boton svg{width:20px;height:20px;flex:none}
 .CEL-boton--meta{background:var(--CEL-meta);color:var(--CEL-meta-tinta)}
 .CEL-boton--meta:hover{background:#F2D640}
@@ -76,25 +75,88 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 .CEL-boton--linea:hover{background:rgba(242,244,238,.08)}
 .CEL-acciones{display:flex;flex-wrap:wrap;gap:12px}
 
-/* Hero */
-.CEL-hero{background:var(--CEL-fondo);padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px)}
-.CEL-hero__rej{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
-.CEL-hero h1{font-size:clamp(2.35rem,5.2vw,4.4rem);max-width:15ch}
-.CEL-hero__lead{font-size:clamp(1.0625rem,1.5vw,1.25rem);color:var(--CEL-suave);max-width:52ch;margin:24px 0 12px}
-.CEL-hero__para{color:var(--CEL-tenue);font-size:.9375rem;max-width:52ch;margin-bottom:28px}
-.CEL-cuenta{margin-top:32px;padding-top:20px;border-top:1px solid var(--CEL-filete);display:flex;align-items:baseline;gap:14px;max-width:52ch}
+/* Recorrido: el mapa del tablero de fondo y la cámara que se mueve con el scroll */
+.CEL-rec{position:relative;background:var(--CEL-fondo)}
+.CEL-rec__mapa{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;z-index:0}
+#CEL-mapa{position:absolute;inset:0;background:#1B261F url(assets/mapa-inicio.jpg) center/cover no-repeat}
+#CEL-mapa.CEL-mapa--listo{background-image:none}
+#CEL-mapa .maplibregl-canvas{position:absolute;left:0;top:0;outline:none}
+#CEL-mapa .maplibregl-marker{position:absolute;top:0;left:0;will-change:transform}
+.CEL-rec__velo{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(27,38,31,.95) 0,rgba(27,38,31,.88) 30%,rgba(27,38,31,.3) 40%,rgba(27,38,31,0) 48%)}
+.CEL-rec__pasos{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh}
+.CEL-pm{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--CEL-cab) + 32px) 0 56px}
+.CEL-pm__in{max-width:var(--CEL-ancho);margin:0 auto;padding:0 24px;width:100%}
+.CEL-pm--hero .CEL-pm__in{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr) minmax(0,360px);align-items:center}
+.CEL-pm--hero .CEL-tar{grid-column:3}
+.CEL-pm h1{font-size:clamp(2.35rem,4.8vw,4.25rem);max-width:15ch}
+.CEL-pm__lead{font-size:clamp(1.0625rem,1.4vw,1.25rem);color:var(--CEL-suave);max-width:50ch;margin:24px 0 12px}
+.CEL-pm__para{color:var(--CEL-tenue);font-size:.9375rem;max-width:50ch;margin-bottom:28px}
+.CEL-pm h2{font-size:clamp(2rem,3.8vw,3.25rem);max-width:17ch}
+.CEL-cuenta{margin-top:32px;padding-top:20px;border-top:1px solid var(--CEL-filete);display:flex;align-items:baseline;gap:14px;max-width:50ch}
 .CEL-cuenta b{font-size:2.5rem;font-weight:800;letter-spacing:-0.03em;color:var(--CEL-meta);line-height:1}
 .CEL-cuenta span{color:var(--CEL-suave);font-size:.9375rem;line-height:1.4}
-.CEL-reji{min-width:0}
-.CEL-reji canvas{width:100%;height:auto}
-.CEL-reji__pie{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline;margin-top:20px;min-height:76px}
-.CEL-reji__n{grid-row:span 2;font-size:3rem;font-weight:800;letter-spacing:-0.03em;line-height:1;color:var(--CEL-meta)}
-.CEL-reji__nom{font-weight:700;font-size:1.0625rem}
-.CEL-reji__det{color:var(--CEL-suave);font-size:.9375rem}
-.CEL-reji__sel{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.CEL-reji__sel button{font:inherit;font-size:.875rem;font-weight:600;color:var(--CEL-suave);background:transparent;border:1px solid var(--CEL-filete);border-radius:999px;padding:7px 14px;cursor:pointer}
-.CEL-reji__sel button[aria-pressed="true"]{background:var(--CEL-meta);border-color:var(--CEL-meta);color:var(--CEL-meta-tinta)}
-.CEL-reji__nota{color:var(--CEL-tenue);font-size:.875rem;margin-top:14px}
+
+/* Tarjeta de pregunta y respuesta */
+.CEL-tar{background:rgba(36,51,42,.93);border:1px solid var(--CEL-filete);border-radius:12px;padding:20px 22px 16px;max-width:420px;box-shadow:0 18px 48px rgba(0,0,0,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.CEL-tar__q{margin:0;padding:10px 14px;border:1px solid var(--CEL-filete);border-radius:8px;background:rgba(27,38,31,.6);font-size:.9375rem;font-weight:600;color:var(--CEL-tinta)}
+.CEL-tar__a{margin:16px 0 18px;font-size:1.0625rem;line-height:1.5;color:var(--CEL-tinta)}
+.CEL-tar__a b{color:var(--CEL-meta);font-weight:700}
+.CEL-tar__cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px;padding:0}
+.CEL-tar__cifras div{background:rgba(27,38,31,.55);border-radius:8px;padding:10px 10px 8px;min-width:0}
+.CEL-tar__cifras dt{font-size:1.125rem;font-weight:800;letter-spacing:-0.01em;font-variant-numeric:tabular-nums;line-height:1.15}
+.CEL-tar__cifras dd{margin:4px 0 0;font-size:.75rem;line-height:1.3;color:var(--CEL-tenue)}
+.CEL-tar__cifras i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:1px}
+.CEL-tar__pie{margin:0;padding-top:10px;border-top:1px solid var(--CEL-filete);font-size:.75rem;color:var(--CEL-tenue)}
+
+/* Avance del recorrido y leyenda */
+.CEL-rec__prog{position:absolute;right:28px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-size:.75rem;color:var(--CEL-tenue);font-variant-numeric:tabular-nums}
+.CEL-rec__prog i{display:block;width:18px;height:3px;border-radius:2px;background:var(--CEL-filete);transition:width .25s ease,background-color .25s ease}
+.CEL-rec__prog i.CEL-on{width:30px;background:var(--CEL-meta)}
+.CEL-ley{position:absolute;right:28px;bottom:24px;background:rgba(27,38,31,.86);border:1px solid var(--CEL-filete);border-radius:8px;padding:10px 12px;font-size:.75rem;color:var(--CEL-suave);max-width:260px}
+.CEL-ley p{margin:0 0 6px;color:var(--CEL-tenue)}
+.CEL-ley ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px}
+.CEL-ley i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* Rótulos sobre el mapa */
+.CEL-et{font:600 .8125rem/1.2 var(--CEL-fuente);color:#F2F4EE;text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 8px rgba(27,38,31,.9);white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .35s ease}
+.CEL-et--d{font-size:.9375rem;font-weight:800;color:#FFE45C}
+.CEL-globo{position:relative;font:500 .8125rem/1.35 var(--CEL-fuente);background:#F2F4EE;color:#1B1B1B;border-radius:8px;padding:9px 12px 10px;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:none;opacity:0;transition:opacity .35s ease;margin-bottom:10px;min-width:168px}
+.CEL-globo::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:#F2F4EE;transform:translateX(-50%) rotate(45deg)}
+.CEL-globo b{display:block;font-weight:800;margin-bottom:2px}
+.CEL-globo span{display:block;font-variant-numeric:tabular-nums}
+.CEL-globo span i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.CEL-globo em{display:block;font-style:normal;font-weight:700;background:#FFE45C;border-radius:4px;padding:2px 6px;margin-top:6px}
+.CEL-vis{opacity:1}
+
+@media (max-width:900px){
+  .CEL-rec__velo{background:linear-gradient(180deg,rgba(27,38,31,.94) 0,rgba(27,38,31,.55) 30%,rgba(27,38,31,0) 46%,rgba(27,38,31,0) 54%,rgba(27,38,31,.7) 72%,rgba(27,38,31,.95) 100%)}
+  #CEL-mapa{background-image:url(assets/mapa-inicio-movil.jpg)}
+  .CEL-pm{align-items:flex-end;padding:calc(var(--CEL-cab) + 20px) 0 28px}
+  .CEL-pm--hero{align-items:flex-start}
+  .CEL-pm--hero .CEL-pm__in{grid-template-columns:minmax(0,1fr)}
+  .CEL-pm--hero .CEL-tar{grid-column:1;margin-top:40vh}
+  .CEL-pm__in{padding:0 16px}
+  .CEL-tar{max-width:none}
+  .CEL-rec__prog{display:none}
+  .CEL-ley{right:12px;left:auto;top:calc(var(--CEL-cab) + 10px);bottom:auto;padding:8px 10px;max-width:200px}
+  .CEL-ley p{display:none}
+}
+@media (max-width:720px){
+  .CEL-pm .CEL-acciones .CEL-boton{width:100%;justify-content:center}
+}
+@media (max-width:900px){ .CEL-rec[data-modo="0"] .CEL-ley{display:none} }
+@media (max-width:900px){ .CEL-rec[data-modo="4"] .CEL-rec__velo{background:rgba(27,38,31,.8)} }
+@media (max-width:720px){ .CEL-pm{padding-bottom:100px} }
+@media (max-width:720px){
+  .CEL-pm:not(.CEL-pm--hero) .CEL-tar{padding:14px 16px 12px}
+  .CEL-tar__q{padding:8px 12px;font-size:.875rem}
+  .CEL-tar__a{font-size:.9375rem;margin:10px 0 12px}
+  .CEL-tar__cifras{margin-bottom:0}
+  .CEL-tar__cifras dt{font-size:1rem}
+  .CEL-pm:not(.CEL-pm--hero) .CEL-tar__pie{display:none}
+  .CEL-globo{font-size:.75rem;min-width:140px;padding:7px 10px 8px}
+  .CEL-et{font-size:.75rem}
+}
 
 /* Cinco fuentes */
 .CEL-fuentes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -202,9 +264,9 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 /* Barra fija de contacto en celular */
 .CEL-barra{display:none}
 
-@media (max-width:1200px){ .CEL-nav{display:none} }
+@media (max-width:1320px){ .CEL-nav{display:none} .CEL-cab__in{grid-template-columns:minmax(max-content,1fr) 18% minmax(max-content,auto)} }
 @media (max-width:1020px){
-  .CEL-hero__rej,.CEL-fuentes,.CEL-lectura,.CEL-cob{grid-template-columns:minmax(0,1fr)}
+  .CEL-fuentes,.CEL-lectura,.CEL-cob{grid-template-columns:minmax(0,1fr)}
   .CEL-mods,.CEL-contr{grid-template-columns:minmax(0,1fr)}
   .CEL-mod,.CEL-mod + .CEL-mod,.CEL-contr > div,.CEL-contr > div + div{padding:24px 0 8px;border-left:0}
   .CEL-mod + .CEL-mod,.CEL-contr > div + div{border-top:1px solid var(--CEL-filete)}
@@ -240,7 +302,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   *{transition:none!important}
 }
 @media print{
-  .CEL-cab,.CEL-barra,.CEL-reji__sel{display:none}
+  .CEL-cab,.CEL-barra,.CEL-rec__mapa{display:none}
 }
 </style>
 </head>
@@ -271,33 +333,106 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
 
 <main id="contenido">
 
-<section class="CEL-hero" id="inicio" aria-labelledby="CEL-h1">
-  <div class="CEL-cont CEL-hero__rej">
-    <div>
-      <h1 id="CEL-h1">La elección se gana sección por sección. Este tablero le dice en cuáles.</h1>
-      <p class="CEL-hero__lead">Consensus Estrategia reúne en una sola consola los cómputos oficiales por casilla, las encuestas con su margen de error, la meta de votos de cada sección y la operación del Día D. Su equipo decide con el mismo dato, cada mañana.</p>
-      <p class="CEL-hero__para">Para dirigencias de partido, candidaturas, coordinación de estructura y consultoras de campaña.</p>
-      <div class="CEL-acciones">
-        <a class="CEL-boton CEL-boton--meta" id="CEL-cta-hero" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
-        <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
-      </div>
-      <p class="CEL-cuenta" id="CEL-cuenta"><b class="CEL-num" id="CEL-dias">174</b><span>días para la jornada electoral del 6 de junio de 2027.</span></p>
+<section class="CEL-rec" id="inicio" data-modo="0" aria-labelledby="CEL-h1">
+  <div class="CEL-rec__mapa" aria-hidden="true">
+    <div id="CEL-mapa"></div>
+    <div class="CEL-rec__velo"></div>
+    <div class="CEL-rec__prog"><span id="CEL-prog-n">1 de 5</span><i class="CEL-on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="CEL-ley">
+      <p>Ganador por sección, diputación local 2024</p>
+      <ul>
+        <li><i style="background:#CF5D76"></i>MORENA y aliados</li>
+        <li><i style="background:#FF9A3C"></i>MC</li>
+        <li><i style="background:#5B8FDB"></i>PAN-PRI-PRD</li>
+      </ul>
     </div>
-    <figure class="CEL-reji" style="margin:0">
-      <canvas id="CEL-lienzo" width="600" height="430" role="img" aria-label="Rejilla de 3,787 cuadros, uno por cada sección electoral de Jalisco; se resaltan las secciones del distrito elegido."></canvas>
-      <div class="CEL-reji__pie" aria-live="polite">
-        <span class="CEL-reji__n CEL-num" id="CEL-r-n">163</span>
-        <span class="CEL-reji__nom" id="CEL-r-nom">Distrito 10 (Zapopan)</span>
-        <span class="CEL-reji__det" id="CEL-r-det">secciones con panorama, metas, plan operativo e informe</span>
+  </div>
+  <div class="CEL-rec__pasos">
+
+    <div class="CEL-pm CEL-pm--hero" data-paso="0">
+      <div class="CEL-pm__in">
+        <div>
+          <h1 id="CEL-h1">La elección se gana sección por sección. Este tablero le dice en cuáles.</h1>
+          <p class="CEL-pm__lead">Consensus Estrategia reúne en una sola consola los cómputos oficiales por casilla, las encuestas con su margen de error, la meta de votos de cada sección y la operación del Día D. Su equipo decide con el mismo dato, cada mañana.</p>
+          <p class="CEL-pm__para">Para dirigencias de partido, candidaturas, coordinación de estructura y consultoras de campaña.</p>
+          <div class="CEL-acciones">
+            <a class="CEL-boton CEL-boton--meta" id="CEL-cta-hero" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
+            <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
+          </div>
+          <p class="CEL-cuenta"><b class="CEL-num CEL-dias">173</b><span>días para la jornada electoral del 6 de junio de 2027.</span></p>
+        </div>
+        <article class="CEL-tar" aria-label="Jalisco en la elección de 2024">
+          <p class="CEL-tar__q">¿Cuánto se votó en Jalisco en 2024?</p>
+          <p class="CEL-tar__a"><b>3,789,518 votos</b> en las 3,783 secciones con cómputo. Votó el 57.2&nbsp;% de la lista nominal.</p>
+          <dl class="CEL-tar__cifras">
+            <div><dt>2,239</dt><dd><i style="background:#CF5D76"></i>secciones ganó MORENA y aliados</dd></div>
+            <div><dt>1,025</dt><dd><i style="background:#FF9A3C"></i>secciones ganó MC</dd></div>
+            <div><dt>519</dt><dd><i style="background:#5B8FDB"></i>secciones ganó PAN-PRI-PRD</dd></div>
+          </dl>
+          <p class="CEL-tar__pie">Diputación local 2024. Cómputo por casilla del IEPC Jalisco.</p>
+        </article>
       </div>
-      <div class="CEL-reji__sel" role="group" aria-label="Elegir distrito">
-        <button type="button" data-d="0" aria-pressed="true">Distrito 10</button>
-        <button type="button" data-d="1" aria-pressed="false">Distrito 4</button>
-        <button type="button" data-d="2" aria-pressed="false">Distrito 3 federal</button>
-        <button type="button" data-d="3" aria-pressed="false">Distrito 19 local</button>
+    </div>
+
+    <div class="CEL-pm" data-paso="1">
+      <div class="CEL-pm__in">
+        <article class="CEL-tar">
+          <p class="CEL-tar__q">¿Dónde está el volumen de la elección?</p>
+          <p class="CEL-tar__a">La mitad de los votos de Jalisco se emitió en <b>954 secciones</b>: una de cada cuatro. La altura de cada sección en el mapa es su votación de 2024.</p>
+          <dl class="CEL-tar__cifras">
+            <div><dt>954</dt><dd>secciones con la mitad del voto</dd></div>
+            <div><dt>38.6&nbsp;%</dt><dd>del voto, entre Guadalajara y Zapopan</dd></div>
+            <div><dt>125</dt><dd>municipios en el mapa</dd></div>
+          </dl>
+          <p class="CEL-tar__pie">Votos totales por sección, diputación local 2024.</p>
+        </article>
       </div>
-      <figcaption class="CEL-reji__nota">Cada cuadro es una de las 3,787 secciones electorales de Jalisco que ya están en el mapa del tablero.</figcaption>
-    </figure>
+    </div>
+
+    <div class="CEL-pm" data-paso="2">
+      <div class="CEL-pm__in">
+        <article class="CEL-tar">
+          <p class="CEL-tar__q">¿Cómo se ve un distrito por dentro?</p>
+          <p class="CEL-tar__a">En el Distrito 10 de Zapopan, <b>MC ganó 113 de 163 secciones</b> y el 47.1&nbsp;% de los votos. Votó el 65.4&nbsp;% de la lista nominal: 8.2 puntos más que en todo el estado.</p>
+          <dl class="CEL-tar__cifras">
+            <div><dt>163</dt><dd>secciones</dd></div>
+            <div><dt>562</dt><dd>casillas</dd></div>
+            <div><dt>237,026</dt><dd>votos</dd></div>
+          </dl>
+          <p class="CEL-tar__pie">Distrito local 10, diputación local 2024. Incluye casillas especiales.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="CEL-pm" data-paso="3">
+      <div class="CEL-pm__in">
+        <article class="CEL-tar">
+          <p class="CEL-tar__q">¿Dónde se decide una elección?</p>
+          <p class="CEL-tar__a">En secciones como estas. La <b>2903</b> la ganó MORENA y aliados por 4 votos, 345 a 341. La <b>3193</b> la ganó MC por 4 votos, 264 a 260. El tablero las encuentra, les pone meta y le dice a su equipo dónde trabajar.</p>
+          <dl class="CEL-tar__cifras">
+            <div><dt>4</dt><dd>votos de diferencia en cada una</dd></div>
+            <div><dt>870</dt><dd>votos en la sección 2903</dd></div>
+            <div><dt>700</dt><dd>votos en la sección 3193</dd></div>
+          </dl>
+          <p class="CEL-tar__pie">Votos por candidatura; los de combinaciones de coalición se reparten entre sus partidos, como en el tablero.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="CEL-pm" data-paso="4">
+      <div class="CEL-pm__in">
+        <div style="max-width:560px">
+          <h2>Su territorio, sección por sección, en una sola consola.</h2>
+          <p class="CEL-pm__lead">Lo que acaba de ver es el mapa del tablero con los cómputos oficiales. En la presentación lo recorremos con su municipio o su distrito.</p>
+          <div class="CEL-acciones">
+            <a class="CEL-boton CEL-boton--meta" href="https://wa.me/523314869677" data-wa="Hola, vengo de la página del Tablero Electoral y quiero agendar una presentación."><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20z"/></svg>Agendar una presentación</a>
+            <a class="CEL-boton CEL-boton--linea" href="https://wa.me/523314869677" data-wa="Hola, quiero cotizar el Tablero Electoral. Mi territorio es: ">Solicitar cotización</a>
+          </div>
+          <p class="CEL-cuenta"><b class="CEL-num CEL-dias">173</b><span>días para la jornada electoral del 6 de junio de 2027.</span></p>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -326,7 +461,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
       <li class="CEL-paso">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" fill="none" stroke="#6F8A74" stroke-width="2"/><rect x="10" y="10" width="44" height="44" fill="#FFE45C"/></svg>
         <div><p class="CEL-paso__esc"><b>1</b>Estado</p><h3>El mapa completo, en 2D y 3D</h3></div>
-        <div><p>Las 3,787 secciones de Jalisco con sus límites municipales. Cada capa responde una pregunta: avance contra la meta, ganador de la sección, prioridad, voto dividido y participación. Debajo, la lista nominal por edad y sexo y la participación de jóvenes.</p></div>
+        <div><p>Las 3,783 secciones con cómputo de Jalisco, con sus límites municipales. Cada capa responde una pregunta: avance contra la meta, ganador de la sección, prioridad, voto dividido y participación. Debajo, la lista nominal por edad y sexo y la participación de jóvenes.</p></div>
       </li>
       <li class="CEL-paso">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" fill="none" stroke="#6F8A74" stroke-width="2"/><rect x="17" y="17" width="30" height="30" fill="#FFE45C"/></svg>
@@ -417,7 +552,7 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   <div class="CEL-cont">
     <h2 id="CEL-h-cob">Lo que ya está construido.</h2>
     <div class="CEL-cob">
-      <p class="CEL-cob__gran"><b class="CEL-num">3,787</b><span>secciones electorales de Jalisco en el mapa 2D y 3D</span></p>
+      <p class="CEL-cob__gran"><b class="CEL-num">3,783</b><span>secciones con cómputo de Jalisco en el mapa 2D y 3D</span></p>
       <div>
         <div class="CEL-tabla-cont">
           <table class="CEL-tabla">
@@ -447,8 +582,8 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
         <div class="CEL-eje__camp" style="left:63.27%;width:30.1%"></div>
         <span class="CEL-eje__lbl" style="left:78.32%">Campañas</span>
         <div class="CEL-eje__pin CEL-eje__pin--jor" style="left:95.41%"></div>
-        <div class="CEL-eje__pin CEL-eje__pin--hoy" id="CEL-hoy" style="left:6.63%"></div>
-        <span class="CEL-eje__lbl" id="CEL-hoy-lbl" style="left:6.63%">Hoy</span>
+        <div class="CEL-eje__pin CEL-eje__pin--hoy" id="CEL-hoy" style="left:7.14%"></div>
+        <span class="CEL-eje__lbl" id="CEL-hoy-lbl" style="left:7.14%">Hoy</span>
       </div>
       <div class="CEL-eje__mes"><span>dic</span><span>ene</span><span>feb</span><span>mar</span><span>abr</span><span>may</span><span>jun</span></div>
     </div>
@@ -575,9 +710,8 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
   var EJE_INI = Date.UTC(2026, 11, 1, 6), EJE_FIN = Date.UTC(2027, 5, 15, 6);
   var ahora = Date.now();
   var dias = Math.ceil((JORNADA - ahora) / DIA);
-  var cuenta = document.getElementById('CEL-cuenta');
-  if (dias > 0) document.getElementById('CEL-dias').textContent = dias.toLocaleString('es-MX');
-  else if (cuenta) cuenta.hidden = true;
+  Array.prototype.forEach.call(document.querySelectorAll('.CEL-dias'), function (b) { b.textContent = dias.toLocaleString('es-MX'); });
+  if (dias <= 0) Array.prototype.forEach.call(document.querySelectorAll('.CEL-cuenta'), function (c) { c.hidden = true; });
   var p = (ahora - EJE_INI) / (EJE_FIN - EJE_INI) * 100;
   var hoy = document.getElementById('CEL-hoy'), hoyL = document.getElementById('CEL-hoy-lbl');
   if (p < 0 || p > 100) { hoy.hidden = true; hoyL.hidden = true; }
@@ -590,79 +724,174 @@ h3{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;line-height:1.25}
     new IntersectionObserver(function (e) { barra.classList.toggle('CEL-ver', !e[0].isIntersecting && e[0].boundingClientRect.top < 0); }).observe(cta);
   }
 
-  /* Rejilla de las 3,787 secciones de Jalisco */
-  var N = 3787;
-  var DIST = [
-    { n: 163, nom: 'Distrito 10 (Zapopan)', det: 'secciones con panorama, metas, plan operativo e informe', ini: 0.10 },
-    { n: 149, nom: 'Distrito 4 (Zapopan)', det: 'secciones con panorama, metas, plan operativo e informe', ini: 0.31 },
-    { n: 214, nom: 'Distrito 3 federal', det: 'secciones en 13 municipios', ini: 0.52 },
-    { n: 278, nom: 'Distrito 19 local', det: 'secciones en 20 municipios', ini: 0.74 }
-  ];
-  var lienzo = document.getElementById('CEL-lienzo');
-  if (!lienzo || !lienzo.getContext) return;
-  var ctx = lienzo.getContext('2d');
-  var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var sel = 0, geo = null, t0 = null, tSel = 0, auto = !quieto, giro = null;
-  var corriendo = false;
-  function pide() { if (!corriendo) { corriendo = true; requestAnimationFrame(dibuja); } }
-  var botones = document.querySelectorAll('.CEL-reji__sel button');
-
-  function medir() {
-    var w = lienzo.parentNode.clientWidth || 600;
-    var angosto = w < 480;
-    var alto = w * (angosto ? 0.86 : 0.70);
-    var cols = Math.max(20, Math.round(Math.sqrt(N * w / alto)));
-    var filas = Math.ceil(N / cols);
-    var paso = w / cols;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var h = Math.ceil(filas * paso);
-    lienzo.width = Math.round(w * dpr); lienzo.height = Math.round(h * dpr);
-    lienzo.style.height = h + 'px';
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    geo = { cols: cols, filas: filas, paso: paso, lado: paso * 0.76, w: w, h: h };
-  }
-  function rango(d) { var a = Math.round(N * DIST[d].ini); return [a, a + DIST[d].n]; }
-  function dibuja(ts) {
-    corriendo = false;
-    if (!geo) return;
-    var t = t0 === null ? 1e9 : ts - t0;
-    ctx.clearRect(0, 0, geo.w, geo.h);
-    var r = rango(sel), tr = quieto ? 1e9 : ts - tSel, pend = false;
-    for (var i = 0; i < N; i++) {
-      var c = i % geo.cols, f = (i / geo.cols) | 0;
-      var ret = (c + f) * 9;
-      var a = quieto ? 1 : Math.min(1, Math.max(0, (t - ret) / 380));
-      if (a < 1) pend = true;
-      if (a <= 0) continue;
-      var dentro = i >= r[0] && i < r[1];
-      var encendido = dentro && (quieto || tr > (i - r[0]) * 3);
-      if (dentro && !encendido) pend = true;
-      ctx.globalAlpha = a;
-      ctx.fillStyle = encendido ? '#FFE45C' : '#3E5A48';
-      ctx.fillRect(c * geo.paso, f * geo.paso, geo.lado, geo.lado);
-    }
-    ctx.globalAlpha = 1;
-    if (pend) pide();
-  }
-  function elige(d, delUsuario) {
-    sel = d; tSel = performance.now();
-    if (delUsuario) { auto = false; clearTimeout(giro); }
-    Array.prototype.forEach.call(botones, function (b, k) { b.setAttribute('aria-pressed', k === d ? 'true' : 'false'); });
-    document.getElementById('CEL-r-n').textContent = DIST[d].n;
-    document.getElementById('CEL-r-nom').textContent = DIST[d].nom;
-    document.getElementById('CEL-r-det').textContent = DIST[d].det;
-    pide();
-    if (auto && d < DIST.length - 1) giro = setTimeout(function () { if (auto) elige(d + 1, false); }, 3600);
-    else if (auto) giro = setTimeout(function () { if (auto) { auto = false; elige(0, false); } }, 3600);
-  }
-  Array.prototype.forEach.call(botones, function (b) {
-    b.addEventListener('click', function () { elige(+b.getAttribute('data-d'), true); });
-  });
-  var espera;
-  window.addEventListener('resize', function () { clearTimeout(espera); espera = setTimeout(function () { medir(); pide(); }, 120); });
-  medir();
-  requestAnimationFrame(function (ts) { t0 = ts; tSel = ts + 1200; dibuja(ts); if (auto) giro = setTimeout(function () { elige(1, false); }, 5200); });
 })();
 </script>
+<script src="assets/maplibre-gl.js"></script>
+<script src="assets/topojson-client.js"></script>
+<script src="assets/jalisco-secciones.js"></script>
+<script>
+/* Recorrido del mapa: la cámara se mueve con el scroll entre cinco encuadres.
+   Mapa del tablero (MapLibre 4.7.1) sin teselas: secciones del INE coloreadas por ganador
+   de la diputación local 2024 (IEPC) y levantadas por sus votos totales. */
+(function () {
+  'use strict';
+  var M = {"jal": [-105.69715, 18.92004, -101.51292, 22.75048], "d10": [-103.47223, 20.61338, -103.39189, 20.73848], "s2903": [-103.4009, 20.73134, -103.39699, 20.73536], "s3193": [-103.42149, 20.61694, -103.41831, 20.62049], "mun": {"Ameca": [-104.0625, 20.5348], "Autlán de Navarro": [-104.305, 19.7566], "Zapotlán el Grande": [-103.5123, 19.6973], "Colotlán": [-103.2779, 22.0984], "Guadalajara": [-103.3352, 20.6782], "Lagos de Moreno": [-101.8696, 21.5333], "Ocotlán": [-102.7383, 20.3858], "Puerto Vallarta": [-105.1489, 20.6981], "Tepatitlán de Morelos": [-102.7133, 20.8173], "Tlajomulco de Zúñiga": [-103.3973, 20.4787], "San Pedro Tlaquepaque": [-103.3486, 20.5924], "Tonalá": [-103.2118, 20.6184], "Zapopan": [-103.4858, 20.7914]}};
+  var REC = document.getElementById('inicio');
+  var CONT = document.getElementById('CEL-mapa');
+  if (!REC || !CONT) return;
+  var PASOS = Array.prototype.slice.call(REC.querySelectorAll('.CEL-pm'));
+  var TICS = Array.prototype.slice.call(REC.querySelectorAll('.CEL-rec__prog i'));
+  var PROG = document.getElementById('CEL-prog-n');
+  var QUIETO = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var clamp = function (x, a, b) { return Math.max(a, Math.min(b, x)); };
+  var lerp = function (a, b, t) { return a + (b - a) * t; };
+  var suave = function (x) { return x * x * (3 - 2 * x); };
+
+  /* posición del scroll como número continuo de paso: 0 … 4 */
+  function pasoContinuo() {
+    var c = window.innerHeight / 2, centros = PASOS.map(function (p) { var r = p.getBoundingClientRect(); return r.top + r.height / 2; });
+    if (c <= centros[0]) return 0;
+    for (var i = 0; i < centros.length - 1; i++) if (c < centros[i + 1]) return i + (c - centros[i]) / (centros[i + 1] - centros[i]);
+    return centros.length - 1;
+  }
+
+  var map = null, K = null, modo = -1, marcas = [], ultimo = {};
+  function marcaModo(m) {
+    if (m === modo) return;
+    modo = m;
+    REC.setAttribute('data-modo', m);
+    TICS.forEach(function (t, i) { t.classList.toggle('CEL-on', i === m); });
+    if (PROG) PROG.textContent = (m + 1) + ' de ' + PASOS.length;
+    marcas.forEach(function (x) { x.el.firstChild.classList.toggle('CEL-vis', x.pasos.indexOf(m) >= 0); });
+    if (map && map.getLayer('secc-3d')) {
+      var col = colorDe(m);
+      map.setPaintProperty('secc-plano', 'fill-color', col);
+      map.setPaintProperty('secc-3d', 'fill-extrusion-color', col);
+      map.setPaintProperty('d10', 'line-opacity', m === 2 || m === 3 ? 1 : 0);
+      map.setPaintProperty('secc-3d', 'fill-extrusion-height', altura(m));
+    }
+  }
+
+  /* altura = votos totales; la escala baja con el acercamiento para que las columnas se lean igual en el estado y en el distrito */
+  function altura(m) {
+    var solo = m === 2 || m === 3, v = function (k) { var x = ['*', ['get', 'h'], k]; return solo ? ['case', ['has', 'd10'], x, 0] : x; };
+    return ['interpolate', ['linear'], ['zoom'], 5, v(30), 7.5, v(5), 11, v(0.4), 13, v(0.2), 15, v(0.1)];
+  }
+  var COL = ['match', ['get', 'g'], 1, '#CF5D76', 2, '#FF9A3C', 3, '#5B8FDB', '#3E5A48'];
+  var APAG = ['match', ['get', 'g'], 1, '#3B2F32', 2, '#443B24', 3, '#27393F', '#26332B'];
+  function colorDe(m) {
+    if (m === 2) return ['case', ['has', 'd10'], COL, APAG];
+    if (m === 3) return ['case', ['has', 'k'], '#FFE45C', ['has', 'd10'], COL, APAG];
+    return COL;
+  }
+
+  function webgl() {
+    try { var c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl'))); }
+    catch (e) { return false; }
+  }
+
+  /* encuadres de cada paso, según el tamaño de la pantalla */
+  function encuadres() {
+    var w = CONT.clientWidth, h = CONT.clientHeight, movil = w < 900;
+    var pHero = movil ? { top: Math.round(h * 0.52), bottom: 20, left: 12, right: 12 } : { top: 96, bottom: 48, left: Math.round(w * 0.45), right: Math.round(w * 0.26) };
+    var pNorm = movil ? { top: 120, bottom: Math.round(h * 0.5), left: 16, right: 16 } : { top: 110, bottom: 80, left: Math.round(w * 0.42), right: Math.round(w * 0.08) };
+    var pFin = movil ? pNorm : { top: 110, bottom: 80, left: Math.round(w * 0.47), right: Math.round(w * 0.06) };
+    function cam(b, p, pitch, bearing, dz, hacia, k) {
+      var c = map.cameraForBounds([[b[0], b[1]], [b[2], b[3]]], { padding: p });
+      var ctr = [c.center.lng, c.center.lat];
+      if (hacia) ctr = [lerp(ctr[0], hacia[0], k), lerp(ctr[1], hacia[1], k)];
+      return { c: ctr, z: c.zoom + dz, p: pitch, b: bearing };
+    }
+    var dos = [Math.min(M.s2903[0], M.s3193[0]) - 0.012, Math.min(M.s2903[1], M.s3193[1]) - 0.012, Math.max(M.s2903[2], M.s3193[2]) + 0.012, Math.max(M.s2903[3], M.s3193[3]) + 0.012];
+    var gdl = M.mun['Guadalajara'];
+    K = [
+      cam(M.jal, pHero, 0, 0, 0),
+      cam(M.jal, pNorm, 55, -20, movil ? 0.3 : 0.35, gdl, 0.35),
+      cam(M.d10, pNorm, 52, -14, -0.15),
+      cam(dos, pNorm, 50, 16, -0.1),
+      cam(M.jal, pFin, 46, 22, 0.05, gdl, 0.15)
+    ];
+  }
+
+  function pinta(paint, layer, prop, v) {
+    var k = layer + prop; if (ultimo[k] != null && Math.abs(ultimo[k] - v) < 0.01) return;
+    ultimo[k] = v; map.setPaintProperty(layer, prop, v);
+  }
+  function actualiza() {
+    pedido = false;
+    var t = pasoContinuo();
+    marcaModo(Math.round(t));
+    if (!map || !K) return;
+    var i = Math.min(Math.floor(t), K.length - 1), f = t - i, A = K[i], B = K[Math.min(i + 1, K.length - 1)];
+    var e = QUIETO ? (f >= 0.5 ? 1 : 0) : suave(clamp((f - 0.2) / 0.6, 0, 1));
+    var ec = B.z > A.z ? 1 - (1 - e) * (1 - e) : e * e;
+    map.jumpTo({ center: [lerp(A.c[0], B.c[0], ec), lerp(A.c[1], B.c[1], ec)], zoom: lerp(A.z, B.z, e), pitch: lerp(A.p, B.p, e), bearing: lerp(A.b, B.b, e) });
+    var k3 = clamp((map.getPitch() - 3) / 20, 0, 1);
+    pinta(0, 'secc-3d', 'fill-extrusion-opacity', 0.95 * k3);
+    pinta(0, 'secc-plano', 'fill-opacity', 1 - k3);
+    pinta(0, 'secc-borde', 'line-opacity', 0.55 * (1 - k3));
+    pinta(0, 'mun', 'line-opacity', 0.55 * (1 - k3) + 0.12);
+  }
+  var pedido = false;
+  function pide() { if (!pedido) { pedido = true; requestAnimationFrame(actualiza); } }
+  window.addEventListener('scroll', pide, { passive: true });
+  window.addEventListener('resize', function () { if (map) { map.resize(); encuadres(); } pide(); });
+  actualiza();
+
+  if (!webgl() || !window.maplibregl || !window.topojson || !window.CEL_TOPO) return;
+  try {
+    map = new maplibregl.Map({
+      container: CONT, interactive: false, attributionControl: false, fadeDuration: 0, maxPitch: 65,
+      style: { version: 8, sources: {}, layers: [{ id: 'fondo', type: 'background', paint: { 'background-color': '#1B261F' } }] },
+      center: [-103.6, 20.8], zoom: 6.3
+    });
+  } catch (err) { map = null; return; }
+  map.on('load', function () {
+    var topo = window.CEL_TOPO, obj = topo.objects.s;
+    map.addSource('secc', { type: 'geojson', data: window.topojson.feature(topo, obj) });
+    map.addSource('estado', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a === b; }) });
+    map.addSource('mun', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a !== b && a.properties.m !== b.properties.m; }) });
+    map.addSource('d10', { type: 'geojson', data: window.topojson.mesh(topo, obj, function (a, b) { return a === b ? !!a.properties.d10 : !!a.properties.d10 !== !!b.properties.d10; }) });
+    map.addLayer({ id: 'secc-plano', type: 'fill', source: 'secc', paint: { 'fill-color': COL, 'fill-opacity': 1, 'fill-antialias': true } });
+    map.addLayer({ id: 'secc-borde', type: 'line', source: 'secc', paint: { 'line-color': '#1B261F', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.2, 12, 0.8], 'line-opacity': 0.55 } });
+    map.addLayer({ id: 'mun', type: 'line', source: 'mun', paint: { 'line-color': '#F2F4EE', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 11, 1.4], 'line-opacity': 0.67 } });
+    map.addLayer({ id: 'estado', type: 'line', source: 'estado', paint: { 'line-color': '#B8C2AD', 'line-width': 1.6, 'line-opacity': 0.9, 'line-blur': 0.6 } });
+    map.addLayer({ id: 'secc-3d', type: 'fill-extrusion', source: 'secc', paint: {
+      'fill-extrusion-color': COL, 'fill-extrusion-opacity': 0, 'fill-extrusion-vertical-gradient': true,
+      'fill-extrusion-height': altura(0)
+    } });
+    map.addLayer({ id: 'd10', type: 'line', source: 'd10', paint: { 'line-color': '#FFE45C', 'line-width': 2.4, 'line-opacity': 0 } });
+    map.setLight({ anchor: 'viewport', color: '#ffffff', intensity: 0.32, position: [1.3, 200, 35] });
+
+    function envuelve(cls) { var o = document.createElement('div'), i = document.createElement('div'); i.className = cls; o.appendChild(i); return o; }
+    var ET = [
+      ['Guadalajara', [0, 1, 4]], ['Puerto Vallarta', [1]], ['Lagos de Moreno', [0, 1, 4]], ['Tepatitlán de Morelos', [1, 4]],
+      ['Zapotlán el Grande', [0, 1, 4]], ['Autlán de Navarro', [1, 4]], ['Colotlán', [0, 1, 4]], ['Ocotlán', [1, 4]]
+    ];
+    ET.forEach(function (x) {
+      var el = envuelve('CEL-et'); el.firstChild.textContent = x[0];
+      new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(M.mun[x[0]]).addTo(map);
+      marcas.push({ el: el, pasos: x[1] });
+    });
+    var d = envuelve('CEL-et CEL-et--d'); d.firstChild.textContent = 'Distrito 10 de Zapopan';
+    new maplibregl.Marker({ element: d, anchor: 'bottom' }).setLngLat([(M.d10[0] + M.d10[2]) / 2, M.d10[3] + 0.004]).addTo(map);
+    marcas.push({ el: d, pasos: [2] });
+    function globo(s, b, filas, nota) {
+      var el = envuelve('CEL-globo');
+      el.firstChild.innerHTML = '<b>Sección ' + s + '</b>' + filas.map(function (f) { return '<span><i style="background:' + f[2] + '"></i>' + f[0] + ' ' + f[1] + '</span>'; }).join('') + '<em>' + nota + '</em>';
+      new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]).addTo(map);
+      marcas.push({ el: el, pasos: [3] });
+    }
+    globo(2903, M.s2903, [['MORENA y aliados', 345, '#CF5D76'], ['MC', 341, '#FF9A3C']], 'Ganó por 4 votos');
+    globo(3193, M.s3193, [['MC', 264, '#FF9A3C'], ['MORENA y aliados', 260, '#CF5D76']], 'Ganó por 4 votos');
+
+    encuadres();
+    var m0 = modo; modo = -1; marcaModo(m0 < 0 ? 0 : m0);
+    actualiza();
+    map.once('idle', function () { CONT.classList.add('CEL-mapa--listo'); });
+  });
+})();
+</script>
+
 </body>
 </html>
